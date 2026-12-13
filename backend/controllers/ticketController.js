@@ -1,5 +1,6 @@
 const ticketService = require("../services/ticketService");
 const ApiError = require("../utils/ApiError")
+const mongoose = require("mongoose");
 
 const createTicket = async (req, res, next) => {
     try {

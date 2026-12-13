@@ -17,7 +17,7 @@ const ticketSchema = new mongoose.Schema({
 
     priority:{
         type: String,
-        enum: ["Low", "MEDIUM", "HIGH"],
+        enum: ["LOW", "MEDIUM", "HIGH"],
         default: "LOW"
     },
     status: {

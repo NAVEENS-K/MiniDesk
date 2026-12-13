@@ -12,7 +12,7 @@ app.use(express.json());
 
 
 const ticketRoutes = require("./routes/ticketRoutes");
-// const errorHandler = require("./middleware/errorMiddleware");
+const errorHandler = require("./middleware/errorMiddleware");
 
 app.use("/api/tickets", ticketRoutes);
 
@@ -26,6 +26,6 @@ app.get("/api/health", (req, res)=> {
     });
 });
 
-// app.use(errorHandler);
+app.use(errorHandler);
 
 module.exports = app;

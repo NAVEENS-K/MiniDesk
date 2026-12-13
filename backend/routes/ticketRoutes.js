@@ -6,11 +6,12 @@ const ticketController = require("../controllers/ticketController");
 const validateObjectId = require("../middleware/validateObjectId");
 const validateTicket = require("../middleware/validateTicket");
 
+router.get("/stats", ticketController.getTicketStats);
+
 router.post("/", validateTicket,ticketController.createTicket);
 
 router.get("/", ticketController.getAllTickets);
 
-router.get("/stats", ticketController.getTicketStats);
 
 router.get("/:id", validateObjectId, ticketController.getTicketById);
 

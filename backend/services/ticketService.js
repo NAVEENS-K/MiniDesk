@@ -79,7 +79,7 @@ const getTicketStats = async() => {
         Ticket.countDocuments({ priority: "LOW"}),
         Ticket.countDocuments({ priority: "MEDIUM"}),
         Ticket.countDocuments({ priority:  "HIGH" }),
-        Ticket.find().sort({ created: -1}).limit(5)
+        Ticket.find().sort({ createdAt: -1}).limit(5)
     ]);
 
     return {
