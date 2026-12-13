@@ -6,7 +6,7 @@ const errorHandler = (err, req, res, next) => {
         statusCode = 400;
         message = "Invalid JSON request";
     }
-    if(err.name === "ValidationError"){
+    else if(err.name === "ValidationError"){
 
         statusCode = 400;
         message = "Validation failed";
@@ -30,7 +30,7 @@ const errorHandler = (err, req, res, next) => {
         message = "Internal server error";
     }
 
-    console.log(err);
+    console.error(err);
 
     res.status(statusCode).json({
         success: false,

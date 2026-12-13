@@ -15,7 +15,7 @@ router.get("/", ticketController.getAllTickets);
 
 router.get("/:id", validateObjectId, ticketController.getTicketById);
 
-router.put("/:id",validateTicket, ticketController.updateTicket);
+router.put("/:id", validateObjectId, validateTicket, ticketController.updateTicket);
 
 router.delete("/:id",validateObjectId, ticketController.deleteTicket);
 
