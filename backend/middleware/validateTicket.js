@@ -1,7 +1,7 @@
 const ApiError = require("../utils/ApiError");
 
 const validateTicket = (req, res, next) => {
-    const { title, description, priority, status} = req.body;
+    const { title, description, priority, status} = req.body || {};
 
     const errors = [];
 
